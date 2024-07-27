@@ -1,7 +1,7 @@
 # 目次
 ## [1.パスワード管理ソフト](https://github.com/Elise-s-Atelier/Overview/wiki/1.%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E7%AE%A1%E7%90%86%E3%82%BD%E3%83%95%E3%83%88)
 
-## [2.メールアカウント](https://github.com/Elise-s-Atelier/Overview/wiki/1.%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E7%AE%A1%E7%90%86%E3%82%BD%E3%83%95%E3%83%88)
+## [2.メールアカウント](https://github.com/Elise-s-Atelier/Overview/wiki/2.%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88)
 
 ## 3.webブラウザ
 
