@@ -5,7 +5,7 @@
 
 ## [3.webブラウザ](https://github.com/Elise-s-Atelier/Overview/wiki/3.web%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6)
 
-## [4.GitHub](https://github.com/Elise-s-Atelier/Overview/wiki/2.%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88)
+## [4.GitHub](https://github.com/Elise-s-Atelier/Overview/wiki/4.GitHub)
 
 ## [5.Qiita](https://github.com/Elise-s-Atelier/Overview/wiki/2.%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88)
 
